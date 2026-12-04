@@ -24,7 +24,7 @@
 `01` building<br>
 <!--BUILDING:START-->
 01 [yakitsu](https://github.com/sidkhuntia/yakitsu) · A desktop-first, offline 8-bit typing runner game<br>
-02 [homebrew-tap](https://github.com/sidkhuntia/homebrew-tap) · Homebrew tap for echo-desk<br>
+02 [advent_of_code](https://github.com/sidkhuntia/advent_of_code)<br>
 03 [midclick](https://github.com/sidkhuntia/midclick) · Mouse middle click simulator
 <!--BUILDING:END-->
 
