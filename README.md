@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [advent_of_code](https://github.com/sidkhuntia/advent_of_code)<br>
-02 [yakitsu](https://github.com/sidkhuntia/yakitsu) · A desktop-first, offline 8-bit typing runner game<br>
-03 [midclick](https://github.com/sidkhuntia/midclick) · Mouse middle click simulator
+01 [homebrew-tap](https://github.com/sidkhuntia/homebrew-tap) · Homebrew tap for echo-desk<br>
+02 [echo](https://github.com/sidkhuntia/echo)<br>
+03 [dotfiles-mac](https://github.com/sidkhuntia/dotfiles-mac)
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
