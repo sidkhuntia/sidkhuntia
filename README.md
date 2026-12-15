@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [tracebind-privacy](https://github.com/sidkhuntia/tracebind-privacy) · Public privacy policy and support for Tracebind<br>
-02 [homebrew-tap](https://github.com/sidkhuntia/homebrew-tap) · Homebrew tap for echo-desk<br>
-03 [echo](https://github.com/sidkhuntia/echo)
+01 [echo](https://github.com/sidkhuntia/echo)<br>
+02 [tracebind-privacy](https://github.com/sidkhuntia/tracebind-privacy) · Public privacy policy and support for Tracebind<br>
+03 [homebrew-tap](https://github.com/sidkhuntia/homebrew-tap) · Homebrew tap for echo-desk
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
