@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [homebrew-tap](https://github.com/sidkhuntia/homebrew-tap) · Homebrew tap for echo-desk<br>
-02 [agentundo](https://github.com/sidkhuntia/agentundo) · Recover accidental file deletions outside Git during AI coding sessions. A local macOS CLI for Claude Code, Codex, and shell commands.<br>
-03 [echo](https://github.com/sidkhuntia/echo)
+01 [last-word-privacy](https://github.com/sidkhuntia/last-word-privacy) · Public privacy policy, terms and support for Last Word<br>
+02 [homebrew-tap](https://github.com/sidkhuntia/homebrew-tap) · Homebrew tap for echo-desk<br>
+03 [agentundo](https://github.com/sidkhuntia/agentundo) · Recover accidental file deletions outside Git during AI coding sessions. A local macOS CLI for Claude Code, Codex, and shell commands.
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
