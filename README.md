@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [obsdian-headings-helper](https://github.com/sidkhuntia/obsdian-headings-helper)<br>
-02 [scheme-claim-desk](https://github.com/sidkhuntia/scheme-claim-desk)<br>
-03 [last-word](https://github.com/sidkhuntia/last-word) · Forge app: capture what only you know before you leave, and find it after
+01 [PreRead](https://github.com/sidkhuntia/PreRead) · VALORANT scouting that shows which plays are worth reviewing: counts, league baselines, later-game checks and the rounds behind every claim. Cloud9 x JetBrains hackathon.<br>
+02 [obsdian-headings-helper](https://github.com/sidkhuntia/obsdian-headings-helper)<br>
+03 [scheme-claim-desk](https://github.com/sidkhuntia/scheme-claim-desk)
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
