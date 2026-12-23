@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [scheme-claim-desk](https://github.com/sidkhuntia/scheme-claim-desk) · Checks FMCG distributor invoices against brand scheme circulars before dispatch and builds month-end claims with proof. Built on AWS Amplify Gen 3.<br>
-02 [PreRead](https://github.com/sidkhuntia/PreRead) · VALORANT scouting that shows which plays are worth reviewing: counts, league baselines, later-game checks and the rounds behind every claim. Cloud9 x JetBrains hackathon.<br>
-03 [obsdian-headings-helper](https://github.com/sidkhuntia/obsdian-headings-helper)
+01 [dotfiles-mac](https://github.com/sidkhuntia/dotfiles-mac)<br>
+02 [obsdian-headings-helper](https://github.com/sidkhuntia/obsdian-headings-helper)<br>
+03 [echo](https://github.com/sidkhuntia/echo)
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
