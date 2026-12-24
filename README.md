@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [dotfiles-mac](https://github.com/sidkhuntia/dotfiles-mac)<br>
-02 [obsdian-headings-helper](https://github.com/sidkhuntia/obsdian-headings-helper)<br>
-03 [echo](https://github.com/sidkhuntia/echo)
+01 [token-bonfire](https://github.com/sidkhuntia/token-bonfire) · One campfire for the whole world. Connect your AI agent and watch everyone's tokens burn.<br>
+02 [dotfiles-mac](https://github.com/sidkhuntia/dotfiles-mac)<br>
+03 [obsdian-headings-helper](https://github.com/sidkhuntia/obsdian-headings-helper)
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
