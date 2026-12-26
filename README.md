@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/sidkhuntia"><img src="https://img.shields.io/badge/linkedin-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:siddharthakhuntia@gmail.com"><img src="https://img.shields.io/badge/email-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://sidkhuntia.in"><img src="https://img.shields.io/badge/website-444?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
-  <a href="https://resume-iota-vert.vercel.app"><img src="https://img.shields.io/badge/resume-444?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  <a href="https://sidkhuntia.in/resume"><img src="https://img.shields.io/badge/resume-444?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"></a>
 </p>
 
 <table>
