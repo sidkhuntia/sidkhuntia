@@ -24,8 +24,8 @@
 `01` building<br>
 <!--BUILDING:START-->
 01 [take-a-part](https://github.com/sidkhuntia/take-a-part) · You speak it. Now read it. Read classic Indian stories aloud with an AI cast, built on Sarvam AI.<br>
-02 [token-bonfire](https://github.com/sidkhuntia/token-bonfire) · One campfire for the whole world. Connect your AI agent and watch everyone's tokens burn.<br>
-03 [dotfiles-mac](https://github.com/sidkhuntia/dotfiles-mac)
+02 [city-daily](https://github.com/sidkhuntia/city-daily) · Tap a city and hear it in a minute: a daily radio briefing with a map that follows every word. Built on Convex for Build Break.<br>
+03 [usage-guard](https://github.com/sidkhuntia/usage-guard) · Keep Claude Code within your subscription limits: a macOS menu bar app
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
