@@ -23,9 +23,9 @@
 
 `01` building<br>
 <!--BUILDING:START-->
-01 [take-a-part](https://github.com/sidkhuntia/take-a-part) · You speak it. Now read it. Read classic Indian stories aloud with an AI cast, built on Sarvam AI.<br>
-02 [city-daily](https://github.com/sidkhuntia/city-daily) · Work out where you could live: compare neighbourhoods in any city by rent, walking time and daily stops, then hear a narrated walk. Built on Convex for Build Break.<br>
-03 [usage-guard](https://github.com/sidkhuntia/usage-guard) · Keep Claude Code within your subscription limits: a macOS menu bar app
+01 [takeback](https://github.com/sidkhuntia/takeback) · Undo for AI agents: every action runs in a virtax machine that can be rewound, and its email waits until you let it go<br>
+02 [take-a-part](https://github.com/sidkhuntia/take-a-part) · You speak it. Now read it. Read classic Indian stories aloud with an AI cast, built on Sarvam AI.<br>
+03 [city-daily](https://github.com/sidkhuntia/city-daily) · Work out where you could live: compare neighbourhoods in any city by rent, walking time and daily stops, then hear a narrated walk. Built on Convex for Build Break.
 <!--BUILDING:END-->
 
 `02` using · Python, Go, TypeScript, React
